@@ -21,7 +21,9 @@ Na stranici „Events“ čija je poveznica odmah pored poveznice za stranicu ko
 
 ![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika5.png)
 
-**NAPAD 1. SSH Brute Force Attack on Honeypot**
+
+
+# NAPAD 1. SSH Brute Force Attack on Honeypot #
 
 **Hipoteza**
 
@@ -80,7 +82,7 @@ Nakon primjenjivanja Wazuh pravila:
 
 Prikazani napad temelji se na korištenju cowrie honeypota koji dopušta prijavu sa svim lozinkama zbog čega su svi zabilježeni događaji prikazani kao uspješni. U stvarnim produkcijskim okruženjima lov na prijetnje provodi se korištenjem više izvora podataka, poput inventara sustava i informacija o instaliranom softveru, koji se mogu analizirati i vizualizirati putem Wazuh nadzorne ploče. Osim toga događaji se često mapiraju na MITRE ATT&CK tehnike kako bi se napadi bolje razumjeli i kako bi se brže i lakše identificirale stvarne prijetnje. (izvori: https://wazuh.com/blog/detecting-threats-using-inventory-data/, https://blackcell.ae/threat-hunting-with-mitre-attck-and-wazuh/)
 
-**2.NAPAD – LSASS MEMORY ACCESS**
+# 2.NAPAD – LSASS MEMORY ACCESS #
 
 **Hipoteza**
 
@@ -120,7 +122,7 @@ U nastavku je prikazan zapis koji ukazuje na pojavu izvršne datoteke u direktor
 
 ![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika10.png)
 
-**3. NAPAD - Data Exfiltration over DNS**
+# 3. NAPAD - Data Exfiltration over DNS #
 
 **Hipoteza**
 
