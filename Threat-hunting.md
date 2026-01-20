@@ -5,21 +5,21 @@ Kako bi se uopće mogli bilježiti događaji željenog uređaja potrebno je akti
 
 Na početnoj stranici Wazuh-a nalaze se informacije o broju agenata koji su aktivni, neaktivni, koji su na čekanju i slično. Osim toga na početnoj stranici nalaze se razni moduli za razne svrhe.
 
-![Početna stranica Wazuha](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika1.png)
+![Početna stranica Wazuha](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika1.png)
 
 S obzirom da se projekt bavi lovom na prijetnje koristiti će se modul direktorij pod nazivom „Security information management“ te će se koristiti njegova kategorija „Security Events“.
 
-![Wazuh Moduli](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika2.png)
+![Wazuh Moduli](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika2.png)
 
 Prilikom ulaska na segment „Security Events“ na ekranu se pojavljuje „Dashboard“ tj. kontrolna ploča koja prikazuje broj događaja, broj uspjelih autentifikacija, broj neuspjelih autentifikacija i broj događaja sa razinom većom od 12. Osim toga prikazani su i grafikoni gdje jedni prikazuju broj događaja i raspon vremena u kojima su se dogodili, a drugi grafikoni prikazuju udijele najčešće zabilježenih događaja. Ispod grafikona nalaze se „Security alerts“ zapisi koji prikazuju događaje koji su poslani sa računala koje se nadzire. 
 
-![Security events dashboard](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika3.png)
+![Security events dashboard](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika3.png)
 
-![Security events dashboard](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika4.png)
+![Security events dashboard](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika4.png)
 
 Na stranici „Events“ čija je poveznica odmah pored poveznice za stranicu kontrolne ploče nalaze se svi zapisi događaja koji se događaju na odabranom računalu. Prikaz događaja može se filtrirati tako da se doda filter, a može se i pretražiti određeni zapis događaja putem tražilice.
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika5.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika5.png)
 
 
 
@@ -66,19 +66,19 @@ Nakon dodavanja pravila potrebno je ponovno pokrenuti Wazuh manager kako bi se p
 
 U nastavku je slika koja prikazuje XML dokument u kojemu je dodano pravilo.
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika6.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika6.png)
 
 U nastavku je prikaz konzole gdje se vršio Brute force napad, a nakon toga su na slikama prikazani zapisi koji su dobiveni prije primjenjivanja Wazuh pravila te nakon primjenjivanja Wazuh pravila.
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika7.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika7.png)
 
 Prije primjenjivanja Wazuh pravila:
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika8.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika8.png)
 
 Nakon primjenjivanja Wazuh pravila:
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika9.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika9.png)
 
 Prikazani napad temelji se na korištenju cowrie honeypota koji dopušta prijavu sa svim lozinkama zbog čega su svi zabilježeni događaji prikazani kao uspješni. U stvarnim produkcijskim okruženjima lov na prijetnje provodi se korištenjem više izvora podataka, poput inventara sustava i informacija o instaliranom softveru, koji se mogu analizirati i vizualizirati putem Wazuh nadzorne ploče. Osim toga događaji se često mapiraju na MITRE ATT&CK tehnike kako bi se napadi bolje razumjeli i kako bi se brže i lakše identificirale stvarne prijetnje. (izvori: https://wazuh.com/blog/detecting-threats-using-inventory-data/, https://blackcell.ae/threat-hunting-with-mitre-attck-and-wazuh/)
 
@@ -120,7 +120,7 @@ Nakon toga bilo je potrebno resetirati Wazuh servis sljedećom naredbom:
 
 U nastavku je prikazan zapis koji ukazuje na pojavu izvršne datoteke u direktoriju koji se često koristi za smještaj zlonamjernog softvera.
 
-![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/dev/hunting/slike/slika10.png)
+![Security events events](https://github.com/nrastija/threat-hunting-lab/blob/main/results/screenshots/hunting/slika10.png)
 
 # 3. NAPAD - Data Exfiltration over DNS #
 
